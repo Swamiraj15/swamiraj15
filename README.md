@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 👋 Hi, I'm Swamiraj Milind Patil
 
 ### 🎓 Artificial Intelligence & Data Science Student | Aspiring Data Analyst
@@ -84,3 +85,21 @@ I'm interested in **Data Analytics, Python programming, and Artificial Intellige
 > "Learning never stops. Every dataset tells a story, and every problem is an opportunity to learn."
 
 ⭐ Thanks for visiting my GitHub profile! Feel free to explore my repositories and connect with me.
+=======
+## Hi there 👋
+
+<!--
+**Swamiraj15/swamiraj15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
+>>>>>>> 73544e77568dc41e09432b77ae723350822da1ae
